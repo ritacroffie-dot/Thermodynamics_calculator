@@ -42,6 +42,7 @@ st.set_page_config(
 
 st.title("Thermodynamics Calculator")
 st.subheader("Ideal-Gas Process Analysis")
+st.caption("Interactive engineering tool for analyzing ideal-gas thermodynamic processes.")
 
 st.write(
     """

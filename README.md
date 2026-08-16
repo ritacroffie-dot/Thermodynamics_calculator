@@ -10,6 +10,8 @@ This Streamlit engineering application performs basic ideal-gas thermodynamic pr
 - Dynamic P–V diagram
 - Input validation and error handling
 - Streamlit web interface
+- Dynamic pressure-volume (P–V) diagram
+- Engineering interpretation of calculated results
 
 ## Live App
 
